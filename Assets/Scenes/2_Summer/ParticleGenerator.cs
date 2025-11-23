@@ -27,11 +27,12 @@ public class ParticleGenerator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Space))
+
+        if(Input.GetKeyDown(KeyCode.Space) && GameManagerSummer.Instance.SuccessCount < 5 && !GameManagerSummer.Instance.isEnd)
         {
             generatePerfectParticle();
         } 
-        else if(Input.GetKeyDown(KeyCode.B))
+        else if(Input.GetKeyDown(KeyCode.B) && GameManagerSummer.Instance.SuccessCount < 5 && !GameManagerSummer.Instance.isEnd)
         {
             generateMissParticle();
         }

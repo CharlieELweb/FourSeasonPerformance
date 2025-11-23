@@ -9,7 +9,7 @@ public class GameManagerSummer : MonoBehaviour
     [SerializeField] private AudioClip winSound, loseSound;
     [SerializeField] private GameObject winParticle, loseParticle;
     public int SuccessCount = 0;
-    private bool isEnd = false;
+    public bool isEnd = false;
     public Animator endAnimation;
     public static GameManagerSummer Instance {get; private set;}
     void Awake()
