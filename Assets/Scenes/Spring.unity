@@ -1287,7 +1287,7 @@ Transform:
   m_GameObject: {fileID: 1013140366}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 5.93, z: 0.028859684}
+  m_LocalPosition: {x: 0, y: 6.82, z: 0.028859684}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1306,7 +1306,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   snowdropPrefab: {fileID: 6712289446273437767, guid: d15bc4fdd185b411f81cfa4d5ac38279, type: 3}
-  offsetX: 2.5
+  offsetX: 2
 --- !u!1001 &1261435699
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1394,6 +1394,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdb0787f09f2748939c33afcbbcca114, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isEnd: 0
   winSound: {fileID: 8300000, guid: f4ed8d2089e8349c59fa5173e59df997, type: 3}
   loseSound: {fileID: 8300000, guid: ef55276a80e2e4b5cbf20df5991d55cd, type: 3}
   winParticle: {fileID: 7644203498537310962, guid: 0751883ef42404d379822ed952c920f3, type: 3}

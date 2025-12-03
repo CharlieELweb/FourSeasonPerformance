@@ -2,10 +2,12 @@ using System.Collections;
 using System.Collections.Generic;
 using DG.Tweening;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
+    
     private AudioSource audioSource;
     [SerializeField] private AudioClip winSound, loseSound;
     [SerializeField] private GameObject winParticle, loseParticle;
@@ -72,7 +74,7 @@ public class GameManager : MonoBehaviour
         {
             if(Input.GetKeyDown(KeyCode.E))
             {
-                SceneLoader.Instance.LoadSceneByName("Main");
+                SceneLoader.Instance.LoadSceneByName("Autumn");
             }
         }
         if(isOn)
